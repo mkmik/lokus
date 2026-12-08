@@ -2,7 +2,7 @@ module mkm.pub/lokus
 
 go 1.26.0
 
-toolchain go1.26.6
+toolchain go1.27.5
 
 require (
 	github.com/alecthomas/kong v0.8.1
